@@ -5,9 +5,10 @@ A Tampermonkey script that hides non-job posts in the [Contra](https://contra.co
 Built by [Ivan Karaman](https://contra.com/ivankaraman) ([@ivan_karaman](https://x.com/ivan_karaman)), the guy who builds [physics simulations for space companies](https://veenie.space) and tracks [NewSpace intel at SpaceFOMO](https://spacefomo.com). Sometimes you just need to find a client.
 
 
-<!-- paste demo video here -->
+[![Contra Job Filter demo](https://img.youtube.com/vi/YIaJshVEJE4/maxresdefault.jpg)](https://www.youtube.com/watch?v=YIaJshVEJE4)
 
-![Screenshot](screenshot.png)
+
+<!-- ![Screenshot](screenshot.png) -->
 
 ---
 
